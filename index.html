@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тренажери з математики</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f6fc;
+  color: #203653;
+}
+header {
+  background: linear-gradient(135deg, #174a83, #3985c9);
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
+}
+header h1 { margin: 0 0 12px; font-size: 32px; }
+header p { margin: 0; font-size: 17px; }
+main {
+  max-width: 950px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+h2 { text-align: center; margin-bottom: 25px; }
+.classes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+}
+.card {
+  display: block;
+  background: white;
+  padding: 25px 15px;
+  border-radius: 14px;
+  text-align: center;
+  text-decoration: none;
+  color: #174a83;
+  font-size: 21px;
+  font-weight: bold;
+  box-shadow: 0 3px 12px #20365318;
+  transition: 0.2s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px #20365328;
+}
+footer {
+  text-align: center;
+  color: #71839a;
+  padding: 25px;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>ТРЕНАЖЕРИ З МАТЕМАТИКИ</h1>
+  <p>Навчайся. Практикуйся. Досягай!</p>
+</header>
+
+<main>
+  <h2>Оберіть клас</h2>
+  <div class="classes">
+    <a class="card" href="5-klas/">5 клас</a>
+    <a class="card" href="6-klas/">6 клас</a>
+    <a class="card" href="7-klas/">7 клас</a>
+    <a class="card" href="8-klas/">8 клас</a>
+    <a class="card" href="9-klas/">9 клас</a>
+    <a class="card" href="10-klas/">10 клас</a>
+    <a class="card" href="11-klas/">11 клас</a>
+  </div>
+</main>
+
+<footer>
+  Навчальні матеріали з математики
+</footer>
+</body>
+</html>
