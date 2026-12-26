@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Математика — 5–6 класи</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef7fc;
+    color: #243b53;
+}
+
+header {
+    background: linear-gradient(135deg, #1976b9, #36a6c9);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    margin: 0 0 12px;
+    font-size: 32px;
+}
+
+header p {
+    margin: 0;
+    font-size: 17px;
+}
+
+main {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.intro {
+    background: white;
+    padding: 22px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 12px rgba(30, 90, 130, 0.08);
+    line-height: 1.6;
+}
+
+h2 {
+    color: #17699f;
+    margin-bottom: 18px;
+}
+
+.topics {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.topic {
+    display: block;
+    background: white;
+    padding: 24px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #24506b;
+    border-left: 5px solid #35b6b1;
+    box-shadow: 0 3px 12px rgba(30, 90, 130, 0.08);
+    transition: 0.2s;
+}
+
+.topic:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(30, 90, 130, 0.14);
+}
+
+.topic h3 {
+    margin: 0 0 9px;
+    color: #17699f;
+}
+
+.topic p {
+    margin: 0;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 30px;
+    color: #17699f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #668397;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .topics {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>МАТЕМАТИКА — 5–6 КЛАСИ</h1>
+    <p>Навчайся. Тренуйся. Досягай успіху!</p>
+</header>
+
+<main>
+
+    <section class="intro">
+        <h2>Вітаємо на сторінці тренажерів!</h2>
+        <p>
+            Тут ти зможеш повторити вивчений матеріал,
+            перевірити свої знання та потренуватися розв'язувати
+            математичні завдання.
+        </p>
+        <p>
+            <strong>Як працювати:</strong>
+            обери тему, відкрий потрібний тренажер
+            і виконай завдання.
+        </p>
+    </section>
+
+    <h2>Оберіть тему</h2>
+
+    <section class="topics">
+
+        <a class="topic" href="#">
+            <h3>Натуральні числа</h3>
+            <p>Числа, дії з ними та їхні властивості.</p>
+        </a>
+
+        <a class="topic" href="#">
+            <h3>Звичайні дроби</h3>
+            <p>Основні поняття та дії зі звичайними дробами.</p>
+        </a>
+
+        <a class="topic" href="#">
+            <h3>Десяткові дроби</h3>
+            <p>Читання, порівняння та обчислення.</p>
+        </a>
+
+        <a class="topic" href="#">
+            <h3>Відсотки</h3>
+            <p>Знаходження відсотків та розв'язування задач.</p>
+        </a>
+
+    </section>
+
+    <a class="back" href="../">← На головну сторінку</a>
+
+</main>
+
+<footer>
+    Тренажери з математики
+</footer>
+
+</body>
+</html>
