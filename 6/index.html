@@ -1,1 +1,125 @@
 
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Математика — 6 клас</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(
+        ellipse at center,
+        #ffffff 0%,
+        #f5fff0 35%,
+        #d9efc8 70%,
+        #a9d58e 100%
+    );
+    color: #24452b;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 55px 20px 35px;
+}
+
+header h1 {
+    color: #286b3b;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 18px;
+    color: #52765a;
+}
+
+.container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.topics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.topic {
+    background: rgba(255,255,255,0.9);
+    border: 1px solid #d4e8cc;
+    border-radius: 18px;
+    padding: 28px 22px;
+    text-align: center;
+    box-shadow: 0 5px 16px rgba(55,105,55,0.10);
+}
+
+.topic h2 {
+    color: #286b3b;
+    font-size: 20px;
+}
+
+.topic p {
+    color: #617765;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+.topic span {
+    display: inline-block;
+    margin-top: 12px;
+    color: #39834c;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: #52765a;
+}
+
+@media (max-width: 800px) {
+    .topics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .topics {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>МАТЕМАТИКА — 6 КЛАС</h1>
+    <p>Навчайся, тренуйся, досягай успіху!</p>
+</header>
+
+<main class="container">
+    <section class="topics">
+        <!-- Тематичні картки додамо наступним кроком -->
+    </section>
+</main>
+
+<footer>
+    Тренажери з математики
+</footer>
+
+</body>
+</html>
